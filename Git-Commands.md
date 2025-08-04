@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Git Commands Reference</h1>
 <p>Essential Git commands for managing your Vers Libre Editor project.</p>
 <h2>🚀 Daily Workflow Commands</h2>
 <h3>Check Status</h3>
