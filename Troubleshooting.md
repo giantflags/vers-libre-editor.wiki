@@ -1,5 +1,3 @@
-# Troubleshooting Guide
-
 Common issues and their solutions for the Vers Libre Editor project.
 
 ## 🚀 Deployment Issues
