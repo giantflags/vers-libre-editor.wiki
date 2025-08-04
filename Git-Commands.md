@@ -177,6 +177,15 @@ git branch -d add-new-feature
 # 2. Commit and push in one go
 git add . &amp;&amp; git commit -m "Quick fix for mobile issue" &amp;&amp; git push origin main
 </code></pre>
+<h3>Complete Development Workflow</h3>
+<pre><code class="language-bash"># 1. Make your changes in VS Code
+# 2. Add, commit, and push
+git add .
+git commit -m "Update feature X"
+git push origin main
+# 3. Update wiki with any new commands or issues you discover
+</code></pre>
+<p><strong>💡 Pro Tip:</strong> After every significant change, update the wiki with any new commands or solutions you discovered!</p>
 <h2>❓ When to Use Each Command</h2>
 
 Situation | Command
@@ -433,6 +442,18 @@ git branch -d add-new-feature
 # 2. Commit and push in one go
 git add . && git commit -m "Quick fix for mobile issue" && git push origin main
 ```
+
+### Complete Development Workflow
+```bash
+# 1. Make your changes in VS Code
+# 2. Add, commit, and push
+git add .
+git commit -m "Update feature X"
+git push origin main
+# 3. Update wiki with any new commands or issues you discover
+```
+
+**💡 Pro Tip:** After every significant change, update the wiki with any new commands or solutions you discovered!
 
 ## ❓ When to Use Each Command
 
