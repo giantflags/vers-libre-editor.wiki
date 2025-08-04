@@ -122,7 +122,3 @@ git push origin main --force
 1. Use browser dev tools (F12)
 2. Test with actual mobile devices
 3. Check both portrait and landscape modes
-
----
-
-**Next:** [[Git Commands](https://claude.ai/chat/Git-Commands)](./Git-Commands) | **Previous:** [[Home](https://claude.ai/chat/Home)](./Home)
