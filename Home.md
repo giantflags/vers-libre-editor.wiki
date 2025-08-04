@@ -6,9 +6,9 @@ Welcome to the Vers Libre Editor documentation! This wiki contains all the comma
 
 - **[[Deployment & Publishing](./Deployment-&-Publishing)** - How to deploy your changes
 - **[[Git Commands]](./Git-Commands)** - Essential Git commands for development
-- **[[Development Setup](Development-Setup)](./Development-Setup)** - Initial project setup
-- **[[Troubleshooting](https://claude.ai/chat/Troubleshooting)](./Troubleshooting)** - Common issues and solutions
-- **[[Project Structure](https://claude.ai/chat/Project-Structure)](./Project-Structure)** - Understanding the codebase
+- **[[Development Setup](./Development-Setup)** - Initial project setup
+- **[[Troubleshooting](./Troubleshooting)** - Common issues and solutions
+- **[[Project Structure](./Project-Structure)** - Understanding the codebase
 
 ## 🚀 Quick Start
 
