@@ -1,5 +1,3 @@
-# Deployment & Publishing
-
 This page covers how to deploy your changes and publish updates to the live site.
 
 ## 🚀 Quick Deploy (Most Common)
