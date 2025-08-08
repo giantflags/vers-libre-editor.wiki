@@ -28,7 +28,7 @@ Welcome to the Vers Libre Editor documentation! This wiki contains all the comma
 
 ## 🔗 Live Site
 
-Your editor is live at: `https://yourusername.github.io/repositoryname`
+The editor is live at: `https://giantflags.github.io/vers-libre-editor`
 
 ---
 
