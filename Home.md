@@ -1,6 +1,6 @@
 # Vers Libre Editor - Developer Wiki
 
-Welcome to the Vers Libre Editor documentation! This wiki contains all the commands and processes you need to develop, deploy, and maintain the project.
+Welcome to the Vers Libre Editor documentation! This wiki contains all the commands and processes you need to develop, deploy, and maintain the project. `https://giantflags.github.io/vers-libre-editor`
 
 ## 📖 Quick Navigation
 
